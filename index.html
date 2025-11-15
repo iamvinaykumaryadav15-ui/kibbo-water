@@ -1,0 +1,795 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>KIBBO Water Technology | RO Spare Parts Wholesaler & Retailer</title>
+    <meta name="description" content="KIBBO Water Technology — ISO certified RO spare parts supplier. Membranes, filters, pumps, tanks, fittings & more. Wholesale & retail. Contact +91 70552 63073.">
+    <meta name="keywords" content="RO spare parts, RO wholesaler, RO retailer, KIBBO Water Technology, RO membranes, RO pumps, Noida RO supplier, Agra RO supplier">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Roboto:wght@400;500&family=Lato:ital@1&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@0.395.0/dist/umd/lucide.js"></script>
+
+    <!-- Custom Styles and Tailwind Configuration -->
+    <style>
+        /* Define custom color palette and fonts */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'kibbo-blue': '#0077C8',
+                        'kibbo-light-blue': '#00BFFF',
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                        tagline: ['Lato', 'sans-serif'],
+                    }
+                }
+            }
+        };
+
+        /* Custom styles for sliders, animations, and components */
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: #333333;
+        }
+        
+        /* Hero and Testimonial Slider */
+        .slider-slide {
+            transition: opacity 1s ease-in-out;
+            position: absolute;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Lightbox Modal */
+        #lightbox {
+            transition: opacity 0.3s ease;
+        }
+
+        /* Floating Action Button Pulse Animation */
+        .fab-pulse {
+            animation: fab-pulse 2s infinite;
+        }
+        @keyframes fab-pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(0, 119, 200, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 10px rgba(0, 119, 200, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(0, 119, 200, 0);
+            }
+        }
+        
+        /* Sticky Header Shrink Effect */
+        #main-header.header-shrink {
+            padding-top: 0.5rem;
+            padding-bottom: 0.5rem;
+        }
+        #main-header.header-shrink .main-nav {
+             padding-top: 0.5rem;
+             padding-bottom: 0.5rem;
+        }
+        #main-header.header-shrink #top-bar {
+            display: none;
+        }
+        
+        /* Footer Wave */
+        .footer-wave {
+            position: relative;
+            background: #1f2937; /* bg-gray-800 */
+        }
+        .footer-wave::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: -50px; /* Wave height */
+            height: 50px;
+            background-size: 100px 100%;
+            /* This SVG creates a soft, repeating wave shape */
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,50 Q25,80 50,50 T100,50 L100,100 L0,100 Z" fill="%231f2937" /></svg>');
+            background-repeat: repeat-x;
+        }
+    </style>
+</head>
+
+<body class="bg-white antialiased">
+
+    <!-- FLOATING ACTION BUTTONS (WhatsApp & Call) -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col gap-4">
+        <a href="https://wa.me/917055263073?text=Hello%20KIBBO%20Water%20Technology%2C%20I%20need%20assistance." target="_blank" class="bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition-all duration-300">
+            <i data-lucide="message-circle" class="w-6 h-6"></i>
+            <span class="sr-only">WhatsApp Chat</span>
+        </a>
+        <a href="tel:+917055263073" class="bg-kibbo-blue text-white p-4 rounded-full shadow-lg fab-pulse hover:bg-kibbo-light-blue transition-all duration-300">
+            <i data-lucide="phone" class="w-6 h-6"></i>
+            <span class="sr-only">Call Now</span>
+        </a>
+    </div>
+
+    <!-- HEADER -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-40 transition-all duration-300">
+        <!-- Top Bar -->
+        <div id="top-bar" class="bg-gray-100 text-gray-700 text-sm hidden md:block transition-all duration-300">
+            <div class="container mx-auto px-4 py-1 flex justify-between items-center">
+                <p class="flex items-center gap-1">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-kibbo-blue"></i>
+                    ISO 9001:2015 Certified Company
+                </p>
+                <div class="flex items-center gap-4">
+                    <a href="tel:+917055263073" class="flex items-center gap-1 hover:text-kibbo-blue">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        +91 70552 63073
+                    </a>
+                    <a href="mailto:kibbowater@gmail.com" class="flex items-center gap-1 hover:text-kibbo-blue">
+                        <i data-lucide="mail" class="w-4 h-4"></i>
+                        kibbowater@gmail.com
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Main Navigation -->
+        <nav id="main-nav-container" class="main-nav bg-white shadow-md transition-all duration-300">
+            <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-2">
+                    <i data-lucide="droplet" class="w-8 h-8 text-kibbo-blue"></i>
+                    <span class="text-2xl font-heading font-bold text-kibbo-blue">KIBBO Water Technology</span>
+                </a>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-toggle" class="md:hidden text-kibbo-blue">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="#home" class="text-gray-700 hover:text-kibbo-blue font-medium">Home</a>
+                    <a href="#products" class="text-gray-700 hover:text-kibbo-blue font-medium">Products</a>
+                    <a href="#services" class="text-gray-700 hover:text-kibbo-blue font-medium">Services</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-kibbo-blue font-medium">Gallery</a>
+                    <a href="#about" class="text-gray-700 hover:text-kibbo-blue font-medium">About</a>
+                    <a href="#contact" class="text-gray-700 hover:text-kibbo-blue font-medium">Contact</a>
+                </div>
+                
+                <!-- Desktop CTAs -->
+                <div class="hidden md:flex items-center gap-2">
+                    <a href="tel:+917055263073" class="bg-kibbo-blue text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-kibbo-light-blue transition-all flex items-center gap-1">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        Call Now
+                    </a>
+                    <a href="https://wa.me/917055263073?text=Hello%20KIBBO" target="_blank" class="bg-green-500 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-green-600 transition-all flex items-center gap-1">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu (Dropdown) -->
+        <div id="mobile-menu" class="md:hidden bg-white shadow-lg hidden flex-col">
+            <a href="#home" class="block py-3 px-6 text-gray-700 hover:bg-gray-100">Home</a>
+            <a href="#products" class="block py-3 px-6 text-gray-700 hover:bg-gray-100">Products</a>
+            <a href="#services" class="block py-3 px-6 text-gray-700 hover:bg-gray-100">Services</a>
+            <a href="#gallery" class="block py-3 px-6 text-gray-700 hover:bg-gray-100">Gallery</a>
+            <a href="#about" class="block py-3 px-6 text-gray-700 hover:bg-gray-100">About</a>
+            <a href="#contact" class="block py-3 px-6 text-gray-700 hover:bg-gray-100">Contact</a>
+            <div class="flex gap-2 p-4 border-t border-gray-100">
+                <a href="tel:+917055263073" class="flex-1 text-center bg-kibbo-blue text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-kibbo-light-blue transition-all">Call Now</a>
+                <a href="https://wa.me/917055263073?text=Hello%20KIBBO" target="_blank" class="flex-1 text-center bg-green-500 text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-green-600 transition-all">WhatsApp</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section id="home" class="h-screen min-h-[700px] w-full relative overflow-hidden">
+            <!-- Slider Background Images -->
+            <div id="hero-slider" class="absolute inset-0">
+                <div class="slider-slide opacity-100 bg-cover bg-center" style="background-image: url('Gemini_Generated_Image_2i3vvv2i3vvv2i3v.png');"></div>
+                <div class="slider-slide opacity-0 bg-cover bg-center" style="background-image: url('ChatGPT%20Image%20Nov%2010,%202025,%2004_28_10%20PM.png');"></div>
+                <div class="slider-slide opacity-0 bg-cover bg-center" style="background-image: url('https://enagic.co.in/wp-content/uploads/2020/12/banner2-e1607669462372.jpg');"></div>
+                <div class="slider-slide opacity-0 bg-cover bg-center" style="background-image: url('https://merlinro.in/wp-content/uploads/2023/09/Banner-21-Sept-2023-1.png');"></div>
+            </div>
+            
+            <!-- Gradient Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-r from-kibbo-blue/70 via-kibbo-blue/30 to-transparent"></div>
+
+            <!-- Hero Text Content -->
+            <div class="relative z-10 h-full flex flex-col justify-center items-start container mx-auto px-4 text-white">
+                <div class="max-w-3xl pt-32">
+                    <h1 class="text-5xl md:text-7xl font-heading font-bold mb-4" style="text-shadow: 2px 2px 8px rgba(0,0,0,0.5);">
+                        KIBBO Water Technology
+                    </h1>
+                    <p class="text-2xl md:text-3xl font-light mb-4" style="text-shadow: 1px 1px 4px rgba(0,0,0,0.5);">
+                        RO Spare Parts • RO Systems • Wholesale & Retail
+                    </p>
+                    <p class="text-xl md:text-2xl font-tagline italic font-light mb-8" style="text-shadow: 1px 1px 4px rgba(0,0,0,0.5);">
+                        Pure Water Solutions You Can Trust
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://wa.me/917055263073?text=Hello%2C%20I%27d%20like%20to%20get%20a%20quote." target="_blank" class="bg-white text-kibbo-blue px-8 py-3 rounded-full text-lg font-bold hover:bg-gray-200 transition-all transform hover:scale-105 flex items-center justify-center gap-2">
+                            <i data-lucide="message-circle" class="w-5 h-5"></i>
+                            Get Quote / Enquire
+                        </a>
+                        <a href="tel:+917055263073" class="border-2 border-white text-white px-8 py-3 rounded-full text-lg font-bold hover:bg-white hover:text-kibbo-blue transition-all transform hover:scale-105 flex items-center justify-center gap-2">
+                            <i data-lucide="phone" class="w-5 h-5"></i>
+                            Call Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUICK CONTACT BAR -->
+        <section class="bg-kibbo-blue text-white shadow-lg">
+            <div class="container mx-auto px-4 py-4 flex flex-wrap justify-center items-center gap-y-4 gap-x-6 md:gap-x-12">
+                <a href="tel:+917055263073" class="flex items-center gap-2 text-lg font-medium hover:text-kibbo-light-blue transition-all">
+                    <i data-lucide="phone" class="w-5 h-5"></i>
+                    <span>+91 70552 63073</span>
+                </a>
+                <a href="https://wa.me/917055263073?text=Hello%20KIBBO" target="_blank" class="flex items-center gap-2 text-lg font-medium hover:text-kibbo-light-blue transition-all">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    <span>WhatsApp Us</span>
+                </a>
+                <a href="mailto:kibbowater@gmail.com" class="flex items-center gap-2 text-lg font-medium hover:text-kibbo-light-blue transition-all">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                    <span>kibbowater@gmail.com</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ABOUT KIBBO -->
+        <section id="about" class="py-20">
+            <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+                <!-- Image -->
+                <div class="relative">
+                    <img src="https://assets.gadgets360cdn.com/pricee/assets/category/202006/brand-kent-water-purifiers-1200x628_1591712789.jpg" alt="About KIBBO Water Technology" class="rounded-lg shadow-xl w-full h-auto object-cover">
+                </div>
+                <!-- Text -->
+                <div>
+                    <span class="text-kibbo-blue font-semibold">About Us</span>
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold mt-2 mb-6 text-gray-800">
+                        KIBBO Water Technology
+                    </h2>
+                    <p class="text-lg text-gray-700 mb-4">
+                        KIBBO Water Technology is an <strong>ISO 9001:2015 certified</strong> RO spare parts wholesaler & retailer. With offices in Agra and Noida, we specialize in high-quality membranes, filters, pumps, tanks, pipes, and full RO purification systems.
+                    </p>
+                    <p class="text-gray-700 mb-6">
+                        We are dedicated to supplying retailers, technicians, and service centers across India with reliable products and exceptional service.
+                    </p>
+                    <a href="#contact" class="bg-kibbo-blue text-white px-6 py-3 rounded-full text-base font-medium hover:bg-kibbo-light-blue transition-all transform hover:scale-105 flex items-center gap-2 w-fit">
+                        Know More
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCT CATEGORIES -->
+        <section id="products" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-800">Product Categories</h2>
+                    <p class="text-lg text-gray-600 mt-2">We are R.O. Spare Parts Wholesaler & Retailer</p>
+                </div>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 md:gap-8">
+                    <!-- Category Card -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group transform hover:scale-105 transition-all duration-300">
+                        <img src="https://assets.gadgets360cdn.com/pricee/assets/category/202006/brand-kent-water-purifiers-1200x628_1591712789.jpg" alt="RO Membranes" class="w-full h-40 md:h-56 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-base md:text-lg font-semibold mb-3">RO Membranes</h3>
+                            <a href="https://wa.me/917055263073?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20RO%20Membranes." target="_blank" class="text-sm text-kibbo-blue font-medium group-hover:underline">Enquire on WhatsApp</a>
+                        </div>
+                    </div>
+                    <!-- Category Card -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group transform hover:scale-105 transition-all duration-300">
+                        <img src="https://aquapro.abudhabi/wp-content/themes/bigbazaar/banner1.jpg" alt="Filters & Cartridges" class="w-full h-40 md:h-56 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-base md:text-lg font-semibold mb-3">Filters & Cartridges</h3>
+                            <a href="https://wa.me/917055263073?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20Filters." target="_blank" class="text-sm text-kibbo-blue font-medium group-hover:underline">Enquire on WhatsApp</a>
+                        </div>
+                    </div>
+                    <!-- Category Card -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group transform hover:scale-105 transition-all duration-300">
+                        <img src="https://enagic.co.in/wp-content/uploads/2020/12/banner2-e1607669462372.jpg" alt="Booster Pumps" class="w-full h-40 md:h-56 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-base md:text-lg font-semibold mb-3">Booster Pumps</h3>
+                            <a href="https://wa.me/917055263073?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20Booster%20Pumps." target="_blank" class="text-sm text-kibbo-blue font-medium group-hover:underline">Enquire on WhatsApp</a>
+                        </div>
+                    </div>
+                    <!-- Category Card -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group transform hover:scale-105 transition-all duration-300">
+                        <img src="https://merlinro.in/wp-content/uploads/2023/09/Banner-21-Sept-2023-1.png" alt="RO Bodies & Tanks" class="w-full h-40 md:h-56 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-base md:text-lg font-semibold mb-3">RO Bodies & Tanks</h3>
+                            <a href="https://wa.me/917055263073?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20RO%20Tanks." target="_blank" class="text-sm text-kibbo-blue font-medium group-hover:underline">Enquire on WhatsApp</a>
+                        </div>
+                    </div>
+                    <!-- Category Card -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group transform hover:scale-105 transition-all duration-300">
+                        <img src="https://placehold.co/400x400/ffffff/333333?text=UV+%2B+UF+Systems" alt="UV+UF Systems" class="w-full h-40 md:h-56 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-base md:text-lg font-semibold mb-3">UV+UF Systems</h3>
+                            <a href="https://wa.me/917055263073?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20UV%2BUP%20Systems." target="_blank" class="text-sm text-kibbo-blue font-medium group-hover:underline">Enquire on WhatsApp</a>
+                        </div>
+                    </div>
+                    <!-- Category Card -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group transform hover:scale-105 transition-all duration-300">
+                        <img src="https://placehold.co/400x400/ffffff/333333?text=Pipe+Fittings+%26+Valves" alt="Pipe Fittings & Valves" class="w-full h-40 md:h-56 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-base md:text-lg font-semibold mb-3">Pipe Fittings & Valves</h3>
+                            <a href="https://wa.me/917055263073?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20Pipe%20Fittings." target="_blank" class="text-sm text-kibbo-blue font-medium group-hover:underline">Enquire on WhatsApp</a>
+                        </div>
+                    </div>
+                    <!-- Category Card -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group transform hover:scale-105 transition-all duration-300">
+                        <img src="https://placehold.co/400x400/ffffff/333333?text=Control+Panels" alt="Control Panels" class="w-full h-40 md:h-56 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-base md:text-lg font-semibold mb-3">Control Panels</h3>
+                            <a href="https://wa.me/917055263073?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20Control%20Panels." target="_blank" class="text-sm text-kibbo-blue font-medium group-hover:underline">Enquire on WhatsApp</a>
+                        </div>
+                    </div>
+                    <!-- Category Card -->
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden group transform hover:scale-105 transition-all duration-300">
+                        <img src="https://placehold.co/400x400/ffffff/333333?text=Commercial+RO+Units" alt="Commercial RO Units" class="w-full h-40 md:h-56 object-cover">
+                        <div class="p-4 text-center">
+                            <h3 class="text-base md:text-lg font-semibold mb-3">Commercial RO Units</h3>
+                            <a href="https://wa.me/917055263073?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20Commercial%20RO." target="_blank" class="text-sm text-kibbo-blue font-medium group-hover:underline">Enquire on WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="py-20">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-800">Our Services</h2>
+                    <p class="text-lg text-gray-600 mt-2">Professional installation, repair, and maintenance.</p>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+                    <!-- Service Tile -->
+                    <div class="text-center p-6 border border-gray-200 rounded-lg hover:shadow-xl transition-all duration-300">
+                        <i data-lucide="cog" class="w-16 h-16 text-kibbo-blue mx-auto mb-4"></i>
+                        <h3 class="text-xl font-semibold mb-2">RO Installation</h3>
+                        <p class="text-gray-600 mb-4">Expert installation for all types of RO systems.</p>
+                        <a href="tel:+917055263073" class="text-kibbo-blue font-medium">Book Service</a>
+                    </div>
+                    <!-- Service Tile -->
+                    <div class="text-center p-6 border border-gray-200 rounded-lg hover:shadow-xl transition-all duration-300">
+                        <i data-lucide="wrench" class="w-16 h-16 text-kibbo-blue mx-auto mb-4"></i>
+                        <h3 class="text-xl font-semibold mb-2">RO Repair & Service</h3>
+                        <p class="text-gray-600 mb-4">Fast and reliable repair services for any issue.</p>
+                        <a href="tel:+917055263073" class="text-kibbo-blue font-medium">Book Service</a>
+                    </div>
+                    <!-- Service Tile -->
+                    <div class="text-center p-6 border border-gray-200 rounded-lg hover:shadow-xl transition-all duration-300">
+                        <i data-lucide="calendar" class="w-16 h-16 text-kibbo-blue mx-auto mb-4"></i>
+                        <h3 class="text-xl font-semibold mb-2">AMC / Maintenance</h3>
+                        <p class="text-gray-600 mb-4">Annual Maintenance Contracts for peace of mind.</p>
+                        <a href="tel:+917055263073" class="text-kibbo-blue font-medium">Book Service</a>
+                    </div>
+                    <!-- Service Tile -->
+                    <div class="text-center p-6 border border-gray-200 rounded-lg hover:shadow-xl transition-all duration-300">
+                        <i data-lucide="truck" class="w-16 h-16 text-kibbo-blue mx-auto mb-4"></i>
+                        <h3 class="text-xl font-semibold mb-2">Wholesale Supply</h3>
+                        <p class="text-gray-600 mb-4">Bulk supply of genuine RO parts for businesses.</p>
+                        <a href="https://wa.me/917055263073?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20wholesale%20supply." target="_blank" class="text-kibbo-blue font-medium">Enquire Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED PRODUCTS (Horizontal Scroll) -->
+        <section class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-800">Featured Products</h2>
+                </div>
+            </div>
+            <div class="flex overflow-x-auto gap-6 px-4 pb-6">
+                <!-- Product Card -->
+                <div class="flex-shrink-0 w-72 bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://assets.gadgets360cdn.com/pricee/assets/category/202006/brand-kent-water-purifiers-1200x628_1591712789.jpg" alt="Featured RO Unit" class="w-full h-40 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold mb-2">Domestic RO Unit</h3>
+                        <p class="text-sm text-gray-600 mb-4">High-performance 10-stage filter.</p>
+                        <a href="https://wa.me/917055263073?text=Get%20price%20for%20Domestic%20RO%20Unit" target="_blank" class="bg-kibbo-blue text-white text-sm px-4 py-2 rounded-full font-medium hover:bg-kibbo-light-blue transition-all w-full text-center block">Get Price on WhatsApp</a>
+                    </div>
+                </div>
+                <!-- Product Card -->
+                <div class="flex-shrink-0 w-72 bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="httpsS://aquapro.abudhabi/wp-content/themes/bigbazaar/banner1.jpg" alt="Featured Membrane" class="w-full h-40 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold mb-2">80 GPD Membrane</h3>
+                        <p class="text-sm text-gray-600 mb-4">Genuine long-lasting membrane.</p>
+                        <a href="https://wa.me/917055263073?text=Get%20price%20for%2080%20GPD%20Membrane" target="_blank" class="bg-kibbo-blue text-white text-sm px-4 py-2 rounded-full font-medium hover:bg-kibbo-light-blue transition-all w-full text-center block">Get Price on WhatsApp</a>
+                    </div>
+                </div>
+                <!-- Product Card -->
+                <div class="flex-shrink-0 w-72 bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://enagic.co.in/wp-content/uploads/2020/12/banner2-e1607669462372.jpg" alt="Featured Pump" class="w-full h-40 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold mb-2">100 GPD Booster Pump</h3>
+                        <p class="text-sm text-gray-600 mb-4">Heavy-duty, low-noise pump.</p>
+                        <a href="https://wa.me/917055263073?text=Get%20price%20for%20100%20GPD%20Pump" target="_blank" class="bg-kibbo-blue text-white text-sm px-4 py-2 rounded-full font-medium hover:bg-kibbo-light-blue transition-all w-full text-center block">Get Price on WhatsApp</a>
+                    </div>
+                </div>
+                <!-- Product Card -->
+                <div class="flex-shrink-0 w-72 bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="httpsWhat-Is-a-Water-Purifier-Types-and-Benefits.jpg" alt="Featured Filter Set" class="w-full h-40 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold mb-2">Full Filter Set</h3>
+                        <p class="text-sm text-gray-600 mb-4">Sediment, Carbon, and more.</p>
+                        <a href="https://wa.me/917055263073?text=Get%20price%20for%20Full%20Filter%20Set" target="_blank" class="bg-kibbo-blue text-white text-sm px-4 py-2 rounded-full font-medium hover:bg-kibbo-light-blue transition-all w-full text-center block">Get Price on WhatsApp</a>
+                    </div>
+                </div>
+                <!-- Product Card -->
+                <div class="flex-shrink-0 w-72 bg-white rounded-lg shadow-lg overflow-hidden">
+                    <img src="https://placehold.co/300x200/ffffff/333333?text=Featured+Tank" alt="Featured Tank" class="w-full h-40 object-cover">
+                    <div class="p-4">
+                        <h3 class="text-lg font-semibold mb-2">Storage Tank (12L)</h3>
+                        <p class="text-sm text-gray-600 mb-4">Food-grade steel tank.</p>
+                        <a href="https://wa.me/917055263073?text=Get%20price%20for%2012L%20Tank" target="_blank" class="bg-kibbo-blue text-white text-sm px-4 py-2 rounded-full font-medium hover:bg-kibbo-light-blue transition-all w-full text-center block">Get Price on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section id="gallery" class="py-20">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-800">Gallery</h2>
+                    <p class="text-lg text-gray-600 mt-2">Our products, warehouse, and happy clients.</p>
+                </div>
+                <!-- Masonry-style Grid -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="md:col-span-2 md:row-span-2">
+                        <img src="https://assets.gadgets360cdn.com/pricee/assets/category/202006/brand-kent-water-purifiers-1200x628_1591712789.jpg" alt="Gallery Image 1" class="gallery-item w-full h-full object-cover rounded-lg shadow-md cursor-pointer hover:opacity-80 transition-all">
+                    </div>
+                    <div>
+                        <img src="httpsSort-by-Type-Water-Purifiers-Price-List-in-India-2024.jpg" alt="Gallery Image 2" class="gallery-item w-full h-full object-cover rounded-lg shadow-md cursor-pointer hover:opacity-80 transition-all">
+                    </div>
+                    <div>
+                        <img src="https://enagic.co.in/wp-content/uploads/2020/12/banner2-e1607669462372.jpg" alt="Gallery Image 3" class="gallery-item w-full h-full object-cover rounded-lg shadow-md cursor-pointer hover:opacity-80 transition-all">
+                    </div>
+                    <div>
+                        <img src="httpsThat-s-a-lot-of-water-bottles-.jpg" alt="Gallery Image 4" class="gallery-item w-full h-full object-cover rounded-lg shadow-md cursor-pointer hover:opacity-80 transition-all">
+                    </div>
+                    <div>
+                        <img src="https://merlinro.in/wp-content/uploads/2023/09/Banner-21-Sept-2023-1.png" alt="Gallery Image 5" class="gallery-item w-full h-full object-cover rounded-lg shadow-md cursor-pointer hover:opacity-80 transition-all">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal -->
+        <div id="lightbox" class="fixed inset-0 bg-black/80 z-50 flex items-center justify-center p-4 hidden" onclick="closeLightbox()">
+            <button class="absolute top-6 right-6 text-white text-4xl">&times;</button>
+            <img id="lightbox-img" src="" alt="Lightbox Image" class="max-w-full max-h-full rounded-lg">
+        </div>
+
+        <!-- TESTIMONIALS -->
+        <section id="testimonials" class="py-20 bg-kibbo-blue text-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold mb-10">What Our Clients Say</h2>
+                <div id="testimonial-slider" class="relative max-w-3xl mx-auto h-48">
+                    <!-- Testimonial Slide -->
+                    <div class="slider-slide opacity-100 flex flex-col justify-center items-center px-6">
+                        <p class="text-xl md:text-2xl italic font-light mb-4">"Excellent quality RO spare parts. KIBBO is my go-to supplier."</p>
+                        <h4 class="text-lg font-semibold">— Dealer, Agra</h4>
+                    </div>
+                    <!-- Testimonial Slide -->
+                    <div class="slider-slide opacity-0 flex flex-col justify-center items-center px-6">
+                        <p class="text-xl md:text-2xl italic font-light mb-4">"Fast delivery and genuine products. Highly recommended for all technicians."</p>
+                        <h4 class="text-lg font-semibold">— Store Owner, Noida</h4>
+                    </div>
+                    <!-- Testimonial Slide -->
+                    <div class="slider-slide opacity-0 flex flex-col justify-center items-center px-6">
+                        <p class="text-xl md:text-2xl italic font-light mb-4">"Great service and support. Mr. Yatendra Singh is very helpful."</p>
+                        <h4 class="text-lg font-semibold">— Service Center, U.P.</h4>
+                    </div>
+                </div>
+                <!-- Slider Controls -->
+                <button id="testimonial-prev" class="absolute left-0 top-1/2 -translate-y-1/2 text-white/50 hover:text-white p-2">
+                    <i data-lucide="chevron-left" class="w-8 h-8"></i>
+                </button>
+                <button id="testimonial-next" class="absolute right-0 top-1/2 -translate-y-1/2 text-white/50 hover:text-white p-2">
+                    <i data-lucide="chevron-right" class="w-8 h-8"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- CONTACT & LOCATION -->
+        <section id="contact" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-800 mb-6">Get In Touch</h2>
+                    <form id="contact-form">
+                        <div class="mb-4">
+                            <label for="name" class="block text-gray-700 mb-2">Name</label>
+                            <input type="text" id="name" name="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-kibbo-blue" required>
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <label for="phone" class="block text-gray-700 mb-2">Phone</label>
+                                <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-kibbo-blue" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-700 mb-2">Email</label>
+                                <input type="email" id="email" name="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-kibbo-blue">
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <label for="city" class="block text-gray-700 mb-2">City</label>
+                            <input type="text" id="city" name="city" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-kibbo-blue">
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-700 mb-2">Message</label>
+                            <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-kibbo-blue" required></textarea>
+                        </div>
+                        <button type="submit" class="bg-kibbo-blue text-white px-8 py-3 rounded-full text-lg font-bold hover:bg-kibbo-light-blue transition-all w-full">
+                            Send Enquiry on WhatsApp
+                        </button>
+                        <p id="form-success" class="text-green-600 mt-4 hidden">Thank you! Your message is being prepared for WhatsApp.</p>
+                    </form>
+                </div>
+                
+                <!-- Location -->
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-heading font-bold text-gray-800 mb-6">Our Offices</h2>
+                    
+                    <!-- Agra Office -->
+                    <div class="mb-8">
+                        <h3 class="text-2xl font-semibold mb-3 flex items-center gap-2">
+                            <i data-lucide="map-pin" class="w-6 h-6 text-kibbo-blue"></i>
+                            Agra (Branch Office)
+                        </h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            Shop No. 20, Vishwakarma Complex, Near Shanti Sweets, Paschimpuri Road, Kargil Petro Pump, Sikandra, Agra – 07 (U.P.)
+                        </p>
+                        <!-- Map Placeholder -->
+                        <div class="w-full h-56 bg-gray-200 rounded-lg flex items-center justify-center text-gray-500">
+                            Map for Agra Office
+                        </div>
+                    </div>
+                    
+                    <!-- Noida Office -->
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-3 flex items-center gap-2">
+                            <i data-lucide="map-pin" class="w-6 h-6 text-kibbo-blue"></i>
+                            Noida (Head Office)
+                        </h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            Near Government Hospital, Gali No. 3, Nithari Village, Sector-31, Noida (U.P.)
+                        </p>
+                        <!-- Map Placeholder -->
+                        <div class="w-full h-56 bg-gray-200 rounded-lg flex items-center justify-center text-gray-500">
+                            Map for Noida Office
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-wave text-gray-300 pt-20 pb-8">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <!-- Column 1: Logo & About -->
+            <div class="md:col-span-2 lg:col-span-1">
+                <a href="#home" class="flex items-center gap-2 mb-4">
+                    <i data-lucide="droplet" class="w-8 h-8 text-white"></i>
+                    <span class="text-2xl font-heading font-bold text-white">KIBBO Water Technology</span>
+                </a>
+                <p class="text-gray-400 mb-2">We are R.O. Spare Parts Wholesaler & Retailer.</p>
+                <p class="text-gray-400 text-sm">Owner: Yatendra Singh</p>
+                <p class="text-gray-400 text-sm mt-2">
+                    <i data-lucide="shield-check" class="w-4 h-4 inline-block -mt-1"></i> ISO 9001:2015 Certified
+                </p>
+            </div>
+            
+            <!-- Column 2: Quick Links -->
+            <div>
+                <h4 class="text-lg font-semibold text-white mb-4">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="#home" class="hover:text-white">Home</a></li>
+                    <li><a href="#products" class="hover:text-white">Products</a></li>
+                    <li><a href="#services" class="hover:text-white">Services</a></li>
+                    <li><a href="#gallery" class="hover:text-white">Gallery</a></li>
+                    <li><a href="#about" class="hover:text-white">About Us</a></li>
+                    <li><a href="#contact" class="hover:text-white">Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Column 3: Head Office (Noida) -->
+            <div>
+                <h4 class="text-lg font-semibold text-white mb-4">Head Office (Noida)</h4>
+                <p class="leading-relaxed mb-2">Near Government Hospital, Gali No. 3, Nithari Village, Sector-31, Noida (U.P.)</p>
+                <a href="tel:+917055263073" class="block hover:text-white">+91 70552 63073</a>
+            </div>
+
+            <!-- Column 4: Branch Office (Agra) -->
+            <div>
+                <h4 class="text-lg font-semibold text-white mb-4">Branch Office (Agra)</h4>
+                <p class="leading-relaxed mb-2">Shop No. 20, Vishwakarma Complex, Sikandra, Agra – 07 (U.P.)</p>
+                <a href="mailto:kibbowater@gmail.com" class="block hover:text-white">kibbowater@gmail.com</a>
+                <a href="mailto:pure1ro@gmail.com" class="block hover:text-white">pure1ro@gmail.com</a>
+            </div>
+        </div>
+        
+        <!-- Copyright -->
+        <div class="container mx-auto px-4 mt-12 border-t border-gray-700 pt-6 text-center text-gray-400 text-sm">
+            <p>&copy; 2024 KIBBO Water Technology. All Rights Reserved. Designed & Developed by [Your Name/Company].</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        window.addEventListener('load', function() {
+            
+            // Initialize Lucide Icons
+            lucide.createIcons();
+            
+            // --- Mobile Menu Toggle ---
+            const menuToggle = document.getElementById('mobile-menu-toggle');
+            const mobileMenu = document.getElementById('mobile-menu');
+            menuToggle.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            // Close menu on link click
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // --- Sticky Header Shrink ---
+            const header = document.getElementById('main-header');
+            const navContainer = document.getElementById('main-nav-container');
+            const topBar = document.getElementById('top-bar');
+            
+            // Set initial padding top for main content
+            function setMainPadding() {
+                 const headerHeight = header.offsetHeight;
+                 document.querySelector('main').style.paddingTop = headerHeight + 'px';
+            }
+            setMainPadding();
+            window.addEventListener('resize', setMainPadding);
+
+            window.onscroll = function() {
+                if (window.scrollY > 50) {
+                    header.classList.add('shadow-lg');
+                    navContainer.classList.add('py-2');
+                    navContainer.classList.remove('py-4');
+                    if (topBar) topBar.classList.add('hidden');
+                } else {
+                    header.classList.remove('shadow-lg');
+                    navContainer.classList.add('py-4');
+                    navContainer.classList.remove('py-2');
+                    if (topBar) topBar.classList.remove('hidden');
+                }
+            };
+
+            // --- Hero Slider ---
+            let heroCurrentSlide = 0;
+            const heroSlides = document.querySelectorAll('#hero-slider .slider-slide');
+            const totalHeroSlides = heroSlides.length;
+
+            function showHeroSlide(index) {
+                heroSlides.forEach((slide, i) => {
+                    slide.style.opacity = (i === index) ? '1' : '0';
+                });
+            }
+
+            function nextHeroSlide() {
+                heroCurrentSlide = (heroCurrentSlide + 1) % totalHeroSlides;
+                showHeroSlide(heroCurrentSlide);
+            }
+            setInterval(nextHeroSlide, 5000); // Change slide every 5 seconds
+
+            // --- Testimonial Slider ---
+            let testimonialCurrentSlide = 0;
+            const testimonialSlides = document.querySelectorAll('#testimonial-slider .slider-slide');
+            const totalTestimonialSlides = testimonialSlides.length;
+            const prevButton = document.getElementById('testimonial-prev');
+            const nextButton = document.getElementById('testimonial-next');
+
+            function showTestimonialSlide(index) {
+                testimonialSlides.forEach((slide, i) => {
+                    slide.style.opacity = (i === index) ? '1' : '0';
+                });
+            }
+
+            prevButton.addEventListener('click', () => {
+                testimonialCurrentSlide = (testimonialCurrentSlide - 1 + totalTestimonialSlides) % totalTestimonialSlides;
+                showTestimonialSlide(testimonialCurrentSlide);
+            });
+
+            nextButton.addEventListener('click', () => {
+                testimonialCurrentSlide = (testimonialCurrentSlide + 1) % totalTestimonialSlides;
+                showTestimonialSlide(testimonialCurrentSlide);
+            });
+
+            // --- Gallery Lightbox ---
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const galleryItems = document.querySelectorAll('.gallery-item');
+
+            galleryItems.forEach(item => {
+                item.addEventListener('click', () => {
+                    openLightbox(item.src);
+                });
+            });
+
+            window.openLightbox = function(src) {
+                lightboxImg.src = src;
+                lightbox.classList.remove('hidden');
+            }
+
+            window.closeLightbox = function() {
+                lightbox.classList.add('hidden');
+            }
+
+            // --- Contact Form to WhatsApp ---
+            const contactForm = document.getElementById('contact-form');
+            const formSuccess = document.getElementById('form-success');
+
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const name = document.getElementById('name').value;
+                const phone = document.getElementById('phone').value;
+                const email = document.getElementById('email').value;
+                const city = document.getElementById('city').value;
+                const message = document.getElementById('message').value;
+
+                let text = `Hello KIBBO Water Technology,\n\n`;
+                text += `I have an enquiry:\n`;
+                text += `Name: ${name}\n`;
+                text += `Phone: ${phone}\n`;
+                if (email) text += `Email: ${email}\n`;
+                if (city) text += `City: ${city}\n`;
+                text += `Message: ${message}\n`;
+
+                const whatsappUrl = `https://wa.me/917055263073?text=${encodeURIComponent(text)}`;
+                
+                // Show success message and open WhatsApp
+                formSuccess.classList.remove('hidden');
+                window.open(whatsappUrl, '_blank');
+                
+                // Reset form
+                contactForm.reset();
+                setTimeout(() => {
+                    formSuccess.classList.add('hidden');
+                }, 4000);
+            });
+        });
+    </script>
+
+</body>
+</html>
